@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Workflow | Google Forms for Business Data &amp; Feedback</title>
+    <meta name="description" content="A step-by-step case study of how a sample café, Davao Brew Café, uses a four-question Google Form, a QR code, and a weekly review to collect and act on customer feedback.">
+    <meta name="author" content="Jeyan Andre Aure, Jhian Kyle Mascosa, Ryan Veloo">
+    <meta name="theme-color" content="#0f3d3e">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f3d3e'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11' fill='none' stroke='%23fcd34d' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <div class="page-shell">
+        <aside class="sidebar">
+            <header>
+                <span class="brand-tag">IT 111, Topic #16</span>
+                <p class="site-title">Google Forms for Business Data &amp; Feedback</p>
+                <p class="site-tagline">Modernizing customer insights and daily business workflows.</p>
+            </header>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul role="list">
+                    <li><a href="index.html">Overview &amp; Goals</a></li>
+                    <li><a href="content.html" aria-current="page">Business Workflow</a></li>
+                    <li><a href="resources.html">Tips &amp; References</a></li>
+                </ul>
+            </nav>
+
+            <nav class="toc" aria-label="On this page">
+                <p class="toc-title">On this page</p>
+                <ul role="list">
+                    <li><a href="#problem">The business problem</a></li>
+                    <li><a href="#workflow">The 4-step workflow</a></li>
+                    <li><a href="#blueprint">Survey blueprint</a></li>
+                    <li><a href="#build-it">Build the form</a></li>
+                    <li><a href="#screenshots">Screenshots</a></li>
+                    <li><a href="#results">Reading the results</a></li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-meta">
+                <strong>Group Members</strong>
+                <span>Jeyan Andre Aure</span>
+                <span>Jhian Kyle Mascosa</span>
+                <span>Ryan Veloo</span>
+                <span>BSIT 1G • Final Project</span>
+            </div>
+        </aside>
+
+        <div class="content-column">
+            <main id="main">
+                <section class="hero-split" aria-labelledby="page-title">
+                    <div>
+                        <p class="page-position">Part 2 of 3: Business workflow</p>
+                        <h1 id="page-title">Case Study: Davao Brew Café Feedback System</h1>
+                        <p class="lead">Four short questions, a QR code on every receipt, and a weekly review turn casual comments into decisions a café manager can act on.</p>
+                    </div>
+
+                    <dl class="glance">
+                        <div>
+                            <dt>Survey length</dt>
+                            <dd>4 questions</dd>
+                        </div>
+                        <div>
+                            <dt>Time to answer</dt>
+                            <dd>About 1 minute</dd>
+                        </div>
+                        <div>
+                            <dt>Manager review</dt>
+                            <dd>Once a week</dd>
+                        </div>
+                    </dl>
+                </section>
+
+                <section class="panel" id="problem" aria-labelledby="problem-title">
+                    <h2 id="problem-title">The Business Problem</h2>
+                    <p>Davao Brew Café wants to measure drink quality and counter service across its branches without paying for expensive point-of-sale (POS) add-ons. Its answer is a short Google Form, shared through QR codes printed on table standees and receipts.</p>
+                    <div class="note">
+                        <p><strong>About this case study:</strong> Davao Brew Café is a fictional business created for this project. The survey design and workflow are realistic, but the response numbers shown later on this page are sample data for illustration only.</p>
+                    </div>
+                </section>
+
+                <section class="panel" id="workflow" aria-labelledby="workflow-title">
+                    <h2 id="workflow-title">The 4-Step Workflow</h2>
+                    <p>The same four steps repeat every week, so the café always has fresh data without extra work for the staff.</p>
+                    <ol class="workflow-steps" role="list">
+                        <li>
+                            <h3>Build the form</h3>
+                            <p>Create a 4-question survey that mixes a dropdown, a rating scale, multiple choice, and one short answer.</p>
+                        </li>
+                        <li>
+                            <h3>Share with a QR code</h3>
+                            <p>Copy the form's link and turn it into a QR code with a free generator. Print it on receipts and table standees.</p>
+                        </li>
+                        <li>
+                            <h3>Collect responses</h3>
+                            <p>Customers scan the code, answer in about a minute, and submit before they leave. Every response is saved automatically.</p>
+                        </li>
+                        <li>
+                            <h3>Analyze weekly</h3>
+                            <p>Managers read the charts in the Responses tab, then link the responses to Google Sheets to compare branches.</p>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="panel" id="blueprint" aria-labelledby="blueprint-title">
+                    <h2 id="blueprint-title">Sample Survey Blueprint</h2>
+                    <p>Each question is tied to one operational goal, so the café collects clean, usable data and nothing it will not use.</p>
+                    <div class="table-wrap" tabindex="0" role="region" aria-labelledby="blueprint-title">
+                        <table aria-labelledby="blueprint-caption">
+                            <thead>
+                                <tr>
+                                    <th scope="col">#</th>
+                                    <th scope="col">Survey question</th>
+                                    <th scope="col">Field type</th>
+                                    <th scope="col">Required</th>
+                                    <th scope="col">Operational goal</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">1</th>
+                                    <td>Which branch did you visit today?</td>
+                                    <td>Dropdown</td>
+                                    <td>Yes</td>
+                                    <td>Compare branch performance</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">2</th>
+                                    <td>How satisfied are you with your drink?</td>
+                                    <td>Linear scale <span class="nowrap">(1–5)</span></td>
+                                    <td>Yes</td>
+                                    <td>Track product quality score</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">3</th>
+                                    <td>How attentive was our counter staff?</td>
+                                    <td>Multiple choice</td>
+                                    <td>Yes</td>
+                                    <td>Measure customer service</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">4</th>
+                                    <td>What seasonal drink should we add next?</td>
+                                    <td>Short answer</td>
+                                    <td>No</td>
+                                    <td>Collect menu ideas</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="table-caption" id="blueprint-caption">Table 1: Survey blueprint for the Davao Brew Café feedback form.</p>
+                    <p>Suggested answer options for question 3: Very attentive, Attentive, Neutral, and Not attentive. Question 4 is optional so that no customer is forced to type.</p>
+                </section>
+
+                <section class="panel" id="build-it" aria-labelledby="build-it-title">
+                    <h2 id="build-it-title">Build the Form Yourself</h2>
+                    <p>These six steps recreate the café's survey in Google Forms.</p>
+                    <ol class="build-steps">
+                        <li>Go to <strong>forms.google.com</strong> and select <strong>Blank form</strong>.</li>
+                        <li>Give the form a title, then add a short description that explains why you are asking and how the answers will be used.</li>
+                        <li>Add the four questions from the blueprint and choose the field type for each one.</li>
+                        <li>Switch on <strong>Required</strong> for questions 1 to 3, and leave question 4 optional.</li>
+                        <li>Open the <strong>Responses</strong> tab and select <strong>Link to Sheets</strong> so every answer is stored in a spreadsheet.</li>
+                        <li>Use <strong>Send</strong> to copy the form's link, then turn that link into a QR code and test it with a phone.</li>
+                    </ol>
+                </section>
+
+                <section class="panel" id="screenshots" aria-labelledby="screenshots-title">
+                    <h2 id="screenshots-title">Interface &amp; Analytics Screenshots</h2>
+                    <p>These screenshots show the form editor and the automated response summary. Select an image to open it at full size.</p>
+
+                    <figure>
+                        <a class="zoom-link" href="images/form-builder.png" target="_blank" rel="noopener noreferrer">
+                            <img src="images/form-builder.png" alt="Screenshot of a sample customer feedback survey created in the Google Forms editor" loading="lazy" decoding="async">
+                        </a>
+                        <figcaption>Figure 1: Sample customer satisfaction form created in Google Forms. Screenshot by the project group.</figcaption>
+                    </figure>
+
+                    <figure>
+                        <a class="zoom-link" href="images/form-reponses.png" target="_blank" rel="noopener noreferrer">
+                            <img src="images/form-reponses.png" alt="Screenshot of the Google Forms Responses tab showing automatically generated charts" loading="lazy" decoding="async">
+                        </a>
+                        <figcaption>Figure 2: Summary charts generated automatically in the Google Forms Responses tab. Screenshot by the project group.</figcaption>
+                    </figure>
+                </section>
+
+                <section class="panel" id="results" aria-labelledby="results-title">
+                    <h2 id="results-title">Reading the Results</h2>
+                    <p>Once responses arrive, the weekly review takes only a few minutes. This chart shows how question 2 might look after 100 responses.</p>
+
+                    <figure class="chart" aria-labelledby="chart-title">
+                        <p class="chart-title" id="chart-title"><strong>Question 2: How satisfied are you with your drink?</strong> Sample data, 100 responses.</p>
+                        <ol class="bars" role="list">
+                            <li>
+                                <span class="bar-label">5, very satisfied</span>
+                                <span class="bar-track"><span class="bar-fill w-45"></span></span>
+                                <span class="bar-value">45%</span>
+                            </li>
+                            <li>
+                                <span class="bar-label">4</span>
+                                <span class="bar-track"><span class="bar-fill w-33"></span></span>
+                                <span class="bar-value">33%</span>
+                            </li>
+                            <li>
+                                <span class="bar-label">3</span>
+                                <span class="bar-track"><span class="bar-fill w-14"></span></span>
+                                <span class="bar-value">14%</span>
+                            </li>
+                            <li>
+                                <span class="bar-label">2</span>
+                                <span class="bar-track"><span class="bar-fill w-5"></span></span>
+                                <span class="bar-value">5%</span>
+                            </li>
+                            <li>
+                                <span class="bar-label">1, not satisfied</span>
+                                <span class="bar-track"><span class="bar-fill w-3"></span></span>
+                                <span class="bar-value">3%</span>
+                            </li>
+                        </ol>
+                        <figcaption>Figure 3: Illustrative distribution of drink-satisfaction ratings. These are sample numbers, not real responses.</figcaption>
+                    </figure>
+
+                    <h3>How a manager reads this chart</h3>
+                    <ul class="clean-list">
+                        <li>Ratings of 4 and 5 make up 78% of the sample (33% plus 45%).</li>
+                        <li>The average rating is 4.1 out of 5.</li>
+                        <li>Ratings of 1 and 2 total 8%. Filtering those rows in Google Sheets shows which branch and which day they came from.</li>
+                    </ul>
+                </section>
+
+                <nav class="pager" aria-label="Page navigation">
+                    <a class="pager-link" href="index.html" rel="prev">
+                        <small>Previous page</small>
+                        <strong>Overview &amp; Goals</strong>
+                    </a>
+                    <a class="pager-link next" href="resources.html" rel="next">
+                        <small>Next page</small>
+                        <strong>Tips &amp; References</strong>
+                    </a>
+                </nav>
+            </main>
+
+            <footer class="site-footer">
+                <p><strong>IT 111: Introduction to Computing, Final Project</strong></p>
+                <p>Topic #16: Google Forms for Business Data Collection and Customer Feedback</p>
+                <p>Developed by Jeyan Andre Aure, Jhian Kyle Mascosa, and Ryan Veloo • BSIT 1G</p>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
